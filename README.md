@@ -92,6 +92,7 @@ and the settings you can give it.
 | [`free-game-findings`](plugins/household/skills/free-game-findings/SKILL.md) | Find and claim free-to-keep game giveaways | Web, browser |
 | [`cloud-storage-organization`](plugins/household/skills/cloud-storage-organization/SKILL.md) | File loose files in cloud storage under rules learned from your corrections in `Agents/Cloud storage organization` | Cloud storage |
 | [`uploading-journal-photos`](plugins/household/skills/uploading-journal-photos/SKILL.md) | Upload a journal entry's photos into its Drive Photos folder under dated filenames | Google Drive, Google Sheets |
+| [`photo-journaling`](plugins/household/skills/photo-journaling/SKILL.md) | Turn a journal into Apple Photos folders and dated albums, with the entry text as the first photo's caption | Apple Photos on a Mac |
 | [`setup-journal-project`](plugins/household/skills/setup-journal-project/SKILL.md) | Set up a Google Drive journal and the instructions that keep it | Google Drive, Google Sheets, `uploading-journal-photos` |
 | [`setup-wayfinder-project`](plugins/household/skills/setup-wayfinder-project/SKILL.md) | Point a household project at the shared Drive Markdown issue tracker | Google Drive, [mattpocock/skills](https://github.com/mattpocock/skills) |
 
