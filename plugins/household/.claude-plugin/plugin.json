@@ -1,8 +1,8 @@
 {
   "name": "household",
   "displayName": "Household",
-  "version": "0.3.0",
-  "description": "Budgeting with YNAB, savings research, free game giveaways, cloud storage organization, and Google Drive journals and trackers.",
+  "version": "0.4.0",
+  "description": "Budgeting with YNAB, savings research, free game giveaways, cloud storage organization, Google Drive journals and trackers, and Apple Photos journals.",
   "author": {
     "name": "tlmader",
     "url": "https://github.com/tlmader"
@@ -16,6 +16,7 @@
     "drive",
     "cloud-storage",
     "journal",
+    "photos",
     "games"
   ]
 }
