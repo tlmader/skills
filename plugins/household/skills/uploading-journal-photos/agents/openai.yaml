@@ -1,8 +1,7 @@
 interface:
   display_name: Uploading Journal Photos
-  short_description: Upload journal photos into a Drive Photos folder
-  default_prompt: Use $uploading-journal-photos to put these photos in the journal
-    Photos folder and record them on the entry.
+  short_description: Send journal photos to Apple Photos
+  default_prompt: Use $uploading-journal-photos to save these journal photos in Apple Photos.
   icon_small: assets/icon.svg
   icon_large: assets/icon.svg
 policy:

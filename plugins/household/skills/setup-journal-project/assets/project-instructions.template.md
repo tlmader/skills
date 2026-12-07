@@ -4,14 +4,14 @@ Use this Google Drive folder as the project's journal.
 
 - Folder: [{{FOLDER_NAME}}]({{FOLDER_URL}})
 - Sheet: [{{SHEET_NAME}}]({{SHEET_URL}})
-- Photos: [Photos]({{PHOTOS_URL}})
 - Goal: {{GOAL}}
 - Default author: {{AUTHOR_NAME}}
 
 The `Entries` tab is one row per event. `Date` is a date value and `Time` is
-a time value. Columns, in order: `Date`, `Time`, `Name`, `Caption`, `Author`,
-`Photos`, `Photo links`. Keep rows ordered by `Date` descending. Leave any
-further column or tab as it is.
+a time value. Columns, in order: `Date`, `Time`, `Name`, `Caption`, `Author`.
+Keep rows ordered by `Date` descending. Leave any further column or tab as it
+is. When the sheet already has `Photos` and `Photo links`, leave the existing
+cells, and write `0` and a blank link on a new row.
 
 The goal above is canonical for what is worth recording.
 
@@ -29,7 +29,6 @@ different date. Set:
 - `Time`: the event time as a time value, or blank when only a date is known.
 - `Author`: the current speaker. The default is {{AUTHOR_NAME}}.
 - `Caption`: the entry, in the author's natural voice.
-- `Photos`: the number of photo files for the row, or `0`.
 
 Resolve `Author` before searching. Search that author's rows near the
 relevant date, then compare the event. Refetch before updating, and require
@@ -54,11 +53,10 @@ and keep an exact timestamp in the caption when the clock time matters.
 Write the caption from the conversation and the photos. Leave device
 metadata and filenames out of the caption unless they matter to the event.
 
-For a row with photos, save the row first, then use
-`uploading-journal-photos`. That skill places the files in `Photos` and sets
-`Photos` and `Photo links`. When an upload fails after the row is saved, keep
-the row, report the photos as pending, and retry against the same row.
+Photos for this journal live in Apple Photos. Use `photo-journaling` for a
+new photo, a retry, or a replacement. A Drive folder named `Photos`, when
+this journal already has one, is legacy: leave it in place and add nothing
+to it. Save the sheet row either way.
 
-Finish the row before ending the turn. Photo uploads handed to a background
-task finish on their own; report their outcome when it arrives. Mention
-journal work when it is useful.
+Finish the row before ending the turn. Mention journal work when it is
+useful.
